@@ -173,3 +173,10 @@ DLC 6, about every 100 ms. Both `LocalPositioning.c` and `zumo/camera.c` define 
 ## Licenses
 
 `zumo/pololu_zumo_2040_robot/` is Pololu's library and keeps its own licenses (`LICENSE.txt`, `LICENSE_sh1106.txt`, `LICENSE_pio_quadrature_counter.txt`).
+
+## Contributors 
+
+Regina Rodriguez
+Angeles Pardo
+Sara Muñiz
+Mariana Diaz 
